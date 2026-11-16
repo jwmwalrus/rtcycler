@@ -142,7 +142,7 @@ func InstanceConfig() Config { return conf }
 // InstanceSuffix suffix used for the running instance
 func InstanceSuffix() string {
 	if instanceSuffix == "" {
-		instanceSuffix, _ = chars.GetRandomLetters(8)
+		instanceSuffix = chars.RandomLetters(8)
 	}
 	return instanceSuffix
 }
