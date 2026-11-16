@@ -9,6 +9,10 @@ This project uses [semantic versions](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.7.6] 2026-11-15
+
+Adjust to chars.RandomLetters
+
 ## [0.7.5] 2026-10-26
 
 Update dependencies
