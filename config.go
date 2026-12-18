@@ -131,6 +131,6 @@ func saveConfig(c Config, path string) (err error) {
 		return
 	}
 
-	err = os.WriteFile(path, file, 0644)
+	err = os.WriteFile(path, file, 0o644)
 	return
 }
